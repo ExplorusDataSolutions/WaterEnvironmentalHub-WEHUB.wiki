@@ -45,7 +45,7 @@ They obviously must have a priori knowledge of the member (via email address).
 1.6.4: Members will be able to remove entries from their associate list.
 
 
-[edit] 2. Catalog Search Requirements
+2. ## Catalog Search Requirements
 2.1: Members will be able to search the data catalogue.
 2.1.1: Members will be able to perform a search of the data catalogue using the following parameters:
 
