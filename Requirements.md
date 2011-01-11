@@ -8,7 +8,7 @@
 
 # Requirements
 
-## 1. Account Management Requirements
+1. ## Account Management Requirements
     1. People must be able to register as a member of the WEHub site.
         1. The following data will be required for registration:
             * handle (username)
