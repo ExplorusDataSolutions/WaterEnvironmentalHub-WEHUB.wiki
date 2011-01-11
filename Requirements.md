@@ -19,19 +19,17 @@
             * university
             * url
             * others 
-
-1.2 .2: A member's email addresses must be confirmed before registration can be completed.
-1.2: A member will be able to change their password.
-1.3: A member will be able to request a password reset.
-1.5: The WEHub will support group administration.
-1.5.1: A member will be able to create groups.
-The member who creates the group is the group owner.
-1.5.1.1: Each group will have the following meta-data associated with it:
-
-    * creator
-    * name
-    * description
-    * creation date 
+        2. A member's email addresses must be confirmed before registration can be completed.
+    2. A member will be able to change their password.
+    3. A member will be able to request a password reset.
+    4. The WEHub will support group administration.
+    5.
+        1. A member will be able to create groups. The member who creates the group is the group owner.
+            1. Each group will have the following meta-data associated with it:
+            * creator
+            * name
+            * description
+            * creation date 
 
 1.5.2: A member will be able to view all groups in the system.
 1.5.3: A member will be able to request access to a group.
