@@ -44,20 +44,19 @@
 
 
 2. ## Catalog Search Requirements
-2.1: Members will be able to search the data catalogue.
-2.1.1: Members will be able to perform a search of the data catalogue using the following parameters:
-
-    * source (member's data, shared data, public system data sets)
-    * region
-    * watershed
-    * station
-    * observation data
-          o observed property categories (eg water quality, water quantity) - TBD
-                + observed properties (eg dissolved oxygen) 
-    * base data
-          o feature datasets 
-    * date range
-    * keyword 
+    1. Members will be able to search the data catalogue.
+        1. Members will be able to perform a search of the data catalogue using the following parameters:
+            * source (member's data, shared data, public system data sets)
+            * region
+            * watershed
+            * station
+            * observation data
+                  o observed property categories (eg water quality, water quantity) - TBD
+                        + observed properties (eg dissolved oxygen) 
+            * base data
+                  o feature datasets 
+            * date range
+            * keyword 
 
 2.1.2: The WEHub will provide a simple search interface using a subset of the parameters in #2.1.1.
 Likely, only keyword search.
