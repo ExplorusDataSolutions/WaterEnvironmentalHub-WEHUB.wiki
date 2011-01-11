@@ -1,10 +1,10 @@
 # Terminology
 
-    * member - someone who has registered an account with the WEHub site.
-    * group - a set of members
-    * group owner - the owner of a group is the member who created it.
-    * data source - an entity in the WEHub that represents the source of data imported into the system.
-    * data owner - the entity that owns a data set in the WEHub. This could be a member or a data source. 
+* member - someone who has registered an account with the WEHub site.
+* group - a set of members
+* group owner - the owner of a group is the member who created it.
+* data source - an entity in the WEHub that represents the source of data imported into the system.
+* data owner - the entity that owns a data set in the WEHub. This could be a member or a data source. 
 
 # Requirements
 
