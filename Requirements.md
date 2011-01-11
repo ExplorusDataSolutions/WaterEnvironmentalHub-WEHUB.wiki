@@ -10,15 +10,15 @@
 
 1. Account Management Requirements
     1. 1.1: People must be able to register as a member of the WEHub site.
-    1. 1.1.1: The following data will be required for registration:
-    * handle (username)
-    * email address
-    * password (with confirmation)
-    * first name
-    * last name
-    * university
-    * url
-    * others 
+        1. 1.1.1: The following data will be required for registration:
+        * handle (username)
+        * email address
+        * password (with confirmation)
+        * first name
+        * last name
+        * university
+        * url
+        * others 
 
 1.1.2: A member's email addresses must be confirmed before registration can be completed.
 1.2: A member will be able to change their password.
