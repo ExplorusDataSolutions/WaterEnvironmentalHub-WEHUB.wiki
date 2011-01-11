@@ -1,4 +1,4 @@
-Terminology
+# Terminology
 
     * member - someone who has registered an account with the WEHub site.
     * group - a set of members
@@ -7,7 +7,7 @@ Terminology
     * data owner - the entity that owns a data set in the WEHub. This could be a member or a data source. 
 
 
-[edit] 1. Account Management Requirements
+1. Account Management Requirements
 1.1: People must be able to register as a member of the WEHub site.
 1.1.1: The following data will be required for registration:
 
