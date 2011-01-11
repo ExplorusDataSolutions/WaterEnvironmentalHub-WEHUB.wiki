@@ -26,23 +26,21 @@
     5.
         1. A member will be able to create groups. The member who creates the group is the group owner.
             1. Each group will have the following meta-data associated with it:
-            * creator
-            * name
-            * description
-            * creation date 
-
-1.5.2: A member will be able to view all groups in the system.
-1.5.3: A member will be able to request access to a group.
-1.5.3.1: When a member requests access to a group, the owner of the group will be notified of the access request.
-1.5.4: Group owners will be able to approve or deny group access to a group.
-1.5.5: Group owners will be able to invite members to join the owned group.
-They obviously must have a priori knowledge of the member (via email address).
-1.6: Each member will be able to administer a private list of associated WEHub members. (i.e. 'friends').
-1.6.1: Members will be able to request the addition of another member to their associate list.
-1.6.1.1: When a member requests that another member be added to their associate list, the member being added will be notified of the request.
-1.6.1.2: Members will be able to approve or deny their addition to another member's associate list.
-1.6.1.3: Approval of a member's participation in another member's associate list, will automatically include the other's member in the approving member's associate list.
-1.6.4: Members will be able to remove entries from their associate list.
+                * creator
+                * name
+                * description
+                * creation date 
+        2. A member will be able to view all groups in the system.
+        3. A member will be able to request access to a group.
+            1. When a member requests access to a group, the owner of the group will be notified of the access request.
+        4. Group owners will be able to approve or deny group access to a group.
+        5. Group owners will be able to invite members to join the owned group. They obviously must have a priori knowledge of the member (via email address).
+        6. Each member will be able to administer a private list of associated WEHub members. (i.e. 'friends').
+            1. Members will be able to request the addition of another member to their associate list.
+                1. When a member requests that another member be added to their associate list, the member being added will be notified of the request.
+            2. Members will be able to approve or deny their addition to another member's associate list.
+            3. Approval of a member's participation in another member's associate list, will automatically include the other's member in the approving member's associate list.
+            4. Members will be able to remove entries from their associate list.
 
 
 2. ## Catalog Search Requirements
