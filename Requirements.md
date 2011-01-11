@@ -20,7 +20,7 @@
             * url
             * others 
 
-1.1.2: A member's email addresses must be confirmed before registration can be completed.
+1.2 .2: A member's email addresses must be confirmed before registration can be completed.
 1.2: A member will be able to change their password.
 1.3: A member will be able to request a password reset.
 1.5: The WEHub will support group administration.
