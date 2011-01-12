@@ -7,7 +7,7 @@
 * group - a set of members
 * group owner - the owner of a group is the member who created it.
 * data source - an entity in the WEHub that represents the source of data imported into the system.
-* data owner - the entity that owns a data set in the WEHub. This could be a member or a data source. 
+* data owner - the entity that owns a data set in the WEHub. This could be a member or a data source.
 
 1. ## Account Management Requirements
     1. People must be able to register as a member of the WEHub site.
