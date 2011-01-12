@@ -2,7 +2,8 @@
 
 ## Terminology
 
-* member - someone who has registered an account with the WEHub site.
+* member - someone who has registered with the WEHub site.
+* user - someone who may be anonymous (not registered) or a registered memeber
 * group - a set of members
 * group owner - the owner of a group is the member who created it.
 * data source - an entity in the WEHub that represents the source of data imported into the system.
