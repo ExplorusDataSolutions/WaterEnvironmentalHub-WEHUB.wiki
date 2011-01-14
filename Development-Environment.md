@@ -3,7 +3,9 @@
 
 * [[Ruby|http://www.ruby-lang.org/en/downloads/]] 
 
-* Ruby on Rails, install 'gem install rails'
+* Gems
+    * Ruby on Rails, install 'gem install rails'
+    * Ruby interface to PostgreSQL RDBMS, install 'gem install pg'
 
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
 
