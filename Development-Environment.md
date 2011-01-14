@@ -2,5 +2,5 @@
 * [[Cygwin (Unix for Windows)|http://www.cygwin.com/]]
 * Ruby on Rails 
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
-* [[PostgreSQL|http://www.postgresql.org/download/]]
+* [[PostgreSQL|http://www.postgresql.org/download/]] Notes: default user is 'postgres'
 * [[PostGIS|http://postgis.refractions.net/download/]]
