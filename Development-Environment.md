@@ -1,8 +1,9 @@
 # Development Environment
 * [[Cygwin (Unix for Windows)|http://www.cygwin.com/]]
 
-* [[Ruby on Rails|http://www.ruby-lang.org/en/downloads/]] 
-note: install Rails "gem install rails', to update rails 'gem update rails'
+* [[Ruby|http://www.ruby-lang.org/en/downloads/]] 
+
+* Ruby on Rails, install 'gem install rails'
 
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
 
