@@ -6,9 +6,9 @@
 * [[Ruby|http://www.ruby-lang.org/en/downloads/]] 
 
 * Gems
-    * Update gem system 'gem update --system'
-    * Ruby on Rails, install 'gem install rails'
-    * Ruby interface to PostgreSQL RDBMS, install 'gem install pg' *note: ensure that PostgreSQL bit version (32/64) matches your gem installation*
+    * Update gem system, command 'gem update --system'
+    * Ruby on Rails, command 'gem install rails'
+    * Ruby interface to PostgreSQL RDBMS, command 'gem install pg' *note: ensure that PostgreSQL bit version (32/64) matches your gem installation*
 
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
 
