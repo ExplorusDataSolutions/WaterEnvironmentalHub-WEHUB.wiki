@@ -1,14 +1,15 @@
 # Development Environment
 * [[Cygwin (Unix for Windows)|http://www.cygwin.com/]]
 
+* [[PostgreSQL|http://www.postgresql.org/download/]] *note: the default user is 'postgres'*
+
 * [[Ruby|http://www.ruby-lang.org/en/downloads/]] 
 
 * Gems
+    * Update gem system 'gem update --system'
     * Ruby on Rails, install 'gem install rails'
-    * Ruby interface to PostgreSQL RDBMS, install 'gem install pg'
+    * Ruby interface to PostgreSQL RDBMS, install 'gem install pg' *note: ensure that PostgreSQL bit version (32/64) matches your gem installation*
 
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
 
-* [[PostgreSQL|http://www.postgresql.org/download/]] 
-note: the default user is 'postgres'
 * [[PostGIS|http://postgis.refractions.net/download/]]
