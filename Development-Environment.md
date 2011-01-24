@@ -18,3 +18,6 @@
     * [[GeoNetwork gem for Rails|https://github.com/joegilbert/gn-geoportal/tree/master/lib]]
     * [[GeoServer gem for Rails|https://github.com/waynegraham/ruby-geoserver]]
     * [[Social Network platform|https://github.com/timothyf/EngineY]]
+
+* Sites of reference:
+    * http://www.geostor.arkansas.gov/G6/Dev.html
