@@ -13,3 +13,7 @@
 * Git ([[Windows|http://msysgit.googlecode.com/files/Git-1.6.4-preview20090730.exe]])
 
 * [[PostGIS|http://postgis.refractions.net/download/]]
+
+* Possible reuse sources: 
+    * [[GeoNetwork gem for Rails|https://github.com/joegilbert/gn-geoportal/tree/master/lib]]
+    * [[Social Network platform|https://github.com/timothyf/EngineY]]
