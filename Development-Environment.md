@@ -16,4 +16,5 @@
 
 * Possible reuse sources: 
     * [[GeoNetwork gem for Rails|https://github.com/joegilbert/gn-geoportal/tree/master/lib]]
+    * [[GeoServer gem for Rails|https://github.com/waynegraham/ruby-geoserver]]
     * [[Social Network platform|https://github.com/timothyf/EngineY]]
