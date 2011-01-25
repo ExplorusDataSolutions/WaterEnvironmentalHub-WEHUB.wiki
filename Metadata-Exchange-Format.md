@@ -1,0 +1,13 @@
+Geonetwork's Metadata Exchange Format (MEF)
+
+Geonetwork uses MEF files to import data into it's catalog.
+
+MEF files are actually zip files. 
+
+There are 3 types of MEF content: 
+
+1. simple : both public and private are omitted.
+2. partial : only public files are provided.
+3. full : both public and private files are provided.
+
+The full spec can be found here: [[Metadata Exchange Format v1.1|http://geonetwork-opensource.org/stable/developers/mef/index.html]]
