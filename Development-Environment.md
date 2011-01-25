@@ -20,4 +20,6 @@
     * [[Social Network platform|https://github.com/timothyf/EngineY]]
 
 * Sites of reference:
-    * http://www.geostor.arkansas.gov/G6/Dev.html
+    * [[http://www.geostor.arkansas.gov/G6/Dev.html]]
+
+* [[More info on MEF files (Metadata Exchange Format)|http://geonetwork-opensource.org/stable/developers/mef/index.html]]
