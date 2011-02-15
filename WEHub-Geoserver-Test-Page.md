@@ -28,9 +28,6 @@
 
 
 
-	//Add layer switcher
-
-
 
     //Declare base layers
 
