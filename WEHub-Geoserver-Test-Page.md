@@ -33,18 +33,13 @@
 
 
     //Declare base layers
-    //var google = new OpenLayers.Layer.Google("Google Maps");
-    //var googles = new OpenLayers.Layer.Google("Google Satellite", { 'type': G_SATELLITE_MAP });
-    //var googleh = new OpenLayers.Layer.Google("Google Hybrid", { 'type': G_HYBRID_MAP });
+
 	var WMS = new OpenLayers.Layer.WMS( "WEHUB WMS",
                     "http://174.129.10.37:8080/geoserver/wms?service=WMS&version=1.1.0&request=GetMap&layers=WE_HUB", {layers: 'basic'});
 
 	//Add layers to map
     map.addLayer(WMS);
 
-
-    var layer_switcher = new OpenLayers.Control.LayerSwitcher();
-    //map.addControl(layer_switcher);
 
 	map.setCenter(new OpenLayers.LonLat(long, lat), zoom);
 	//if (!map.getCenter()) map.zoomToMaxExtent();
