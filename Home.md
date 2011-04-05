@@ -4,7 +4,7 @@
 
 [[Google Maps API Key]]
 
-[[How to Spatially Enable a PostgreSQL database]]
+[[How to Spatially enable a PostgreSQL database]]
 
 # External Links
 
