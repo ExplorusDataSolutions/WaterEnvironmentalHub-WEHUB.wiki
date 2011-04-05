@@ -4,6 +4,8 @@
 
 [[Google Maps API Key]]
 
+[[How to Spatially Enable a PostgreSQL database]]
+
 # External Links
 
 * [[UI Prototype|https://tesera.protoshare.com/]]
