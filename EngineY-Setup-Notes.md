@@ -30,3 +30,8 @@ ruby -v
 * ruby 1.8.7 (2011-02-18 patchlevel 334) [x86_64-linux]
 
 Using RVM and [this page](http://www.stjhimy.com/posts/10-five-quick-steps-to-set-up-rvm-with-rails-2-and-rails3) as a guide.
+
+Getting rmagick gem up and running
+
+* Prerequisites for rmagick [Installing RMagick 2 on Linux](http://rmagick.rubyforge.org/install2-linux.html) or [Install ImageMagick From Source](http://www.imagemagick.org/script/install-source.php?ImageMagick=6f8b6pk2slrhpacgepavp8e1a1#unix)
+* gem install rmagick
