@@ -24,3 +24,9 @@ gem list --local
 * rubygems-update (1.7.2, 1.5.3, **1.3.7**)
 * xml-simple (1.0.15)
 * yui-compressor (0.9.6)
+
+ruby -v
+
+* ruby 1.8.7 (2011-02-18 patchlevel 334) [x86_64-linux]
+
+Using RVM and [this page](http://www.stjhimy.com/posts/10-five-quick-steps-to-set-up-rvm-with-rails-2-and-rails3) as a guide.
