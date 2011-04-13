@@ -6,6 +6,8 @@
 
 [[How to Spatially enable a PostgreSQL database]]
 
+[[EngineY Setup Notes]]
+
 # External Links
 
 * [[UI Prototype|https://tesera.protoshare.com/]]
