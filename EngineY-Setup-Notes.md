@@ -11,7 +11,9 @@ gem list --local
 * builder (3.0.0)
 * closure-compiler (1.1.1)
 * **disguise (2.0.0)**
+* **hpricot (0.8.4)**
 * jammit (0.6.0)
+* **json (1.5.1)**
 * mime-types (1.16)
 * open4 (1.0.1)
 * pg (0.10.1)
@@ -20,10 +22,12 @@ gem list --local
 * rack (1.1.2, 1.0.1)
 * **rails (2.3.5)**
 * rake (0.8.7)
+* rmagick (2.13.1)
 * ruby-openid (2.1.8, 2.0.4)
-* rubygems-update (1.7.2, 1.5.3, **1.3.7**)
+* **rubygems-update (1.7.2, 1.5.3, 1.3.7)**
 * xml-simple (1.0.15)
 * yui-compressor (0.9.6)
+
 
 ruby -v
 
