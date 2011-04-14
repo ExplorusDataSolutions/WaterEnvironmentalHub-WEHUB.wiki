@@ -22,7 +22,7 @@ gem list --local
 * rack (1.1.2, 1.0.1)
 * **rails (2.3.5)**
 * rake (0.8.7)
-* rmagick (2.13.1)
+* **rmagick (2.13.1)**
 * ruby-openid (2.1.8, 2.0.4)
 * **rubygems-update (1.7.2, 1.5.3, 1.3.7)**
 * xml-simple (1.0.15)
