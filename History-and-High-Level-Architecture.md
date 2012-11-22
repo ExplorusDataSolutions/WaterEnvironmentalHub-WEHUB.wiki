@@ -36,3 +36,5 @@ A number of console scripts have been created to manage the WEHub. Some of these
 * search/do_prime_search_and_email.sh - This script primes the Search App cache after the cache has been purged.
 * consoles/catalogue/do_refresh_geoserver_cache.sh - This script caches some of the large datasets from GeoServer in the Catalogue Service to make downloads quicker.
 * consoles/geonetwork/do_reboot_tomcat_when_offline_and_email.sh - This script monitors GeoNetwork's Tomcat and restarts it when crashes.
+
+High Level Architectural Diagram![test](https://github.com/tesera/WEHub/blob/master/wiki/images/Highlevel.jpg?raw=true)
