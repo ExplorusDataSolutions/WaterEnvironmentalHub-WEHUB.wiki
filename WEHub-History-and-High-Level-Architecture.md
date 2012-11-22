@@ -25,9 +25,9 @@ The Catalogue Service contains most of the application data - GeoServer contains
 A number of console scripts have been created to manage the WEHub. Some of these scripts have been single use scripts while others are run on a schedule via cronjobs. 
 ### Scheduled Scripts
 * catalogue/kill_pgsql2shp.sh - pgsql2shp is a PostGIS utility triggered from the catalogue service when translating a shape file. This script kills any hung up instances of pgsql20shp daily.
-* catalogue/do_import_geocens.sh - GeoCens is an organization that provides some of our external services. This script pings GeoCens then updates the Catalogue Service.
-* catalogue/do_import_alberta_water_portal.sh - The Alberta Water Portal is an organization that provides some of our external services. This script pings The Alberta Water Portal then updates the Catalogue Service.
-* catalogue/do_import_water_cloud.sh - The Water Cloud is an organization that provides some of our external services. This script pings The Water Cloud then updates the Catalogue Service.
+* catalogue/do_import_geocens.sh - GeoCens is an organization that provides some of our external services. This script pings GeoCens then updates the Catalogue Service daily.
+* catalogue/do_import_alberta_water_portal.sh - The Alberta Water Portal is an organization that provides some of our external services. This script pings The Alberta Water Portal then updates the Catalogue Service daily.
+* catalogue/do_import_water_cloud.sh - The Water Cloud is an organization that provides some of our external services. This script pings the Water Cloud then updates the Catalogue Service daily.
 * geonetwork/do_recycle_tomcat_and_email.sh - GeoNetwork is a big Java application that runs on the Tomcat webservice, GeoNetwork can consume a large amount of memory (possibly a memory leak), recycling Tomcat daily is a quick way to free up memory.
 * geonetwork/do_import.sh - This script loads GeoNetwork's search index with the latest data from the Catalogue Service daily.
 * geoserver/do_import.sh - This script loads the base data from GeoServer into the Catalogue Service daily.
