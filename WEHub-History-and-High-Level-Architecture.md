@@ -30,7 +30,7 @@ A number of console scripts have been created to manage the WEHub. Some of these
 * catalogue/do_import_water_cloud.sh - The Water Cloud is an organization that provides some of our external services. This script pings The Water Cloud then updates the Catalogue Service.
 * geonetwork/do_recycle_tomcat_and_email.sh - GeoNetwork is a big Java application that runs on the Tomcat webservice, GeoNetwork can consume a large amount of memory (possibly a memory leak), recycling Tomcat daily is a quick way to free up memory.
 * geonetwork/do_import.sh - This script loads GeoNetwork's search index with the latest data from the Catalogue Service daily.
-* geoserver/do_import.sh - This script loads the base data from GeoServer into the Catalogue Service.
+* geoserver/do_import.sh - This script loads the base data from GeoServer into the Catalogue Service daily.
 * search/do_clear_search_cache_and_email.sh - This script clears the memory cache for the Search App daily.
 * search/do_clear_html_cache_and_email.sh - This script clears the HTML cache for the Search App weekly.
 * search/do_prime_search_and_email.sh - This script primes the Search App cache after the cache has been purged.
