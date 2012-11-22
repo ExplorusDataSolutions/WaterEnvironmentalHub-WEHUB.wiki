@@ -38,4 +38,4 @@ A number of console scripts have been created to manage the WEHub. Some of these
 * consoles/geonetwork/do_reboot_tomcat_when_offline_and_email.sh - This script monitors GeoNetwork's Tomcat and restarts it when crashes.
 
 ## High Level Architectural Diagram
-This high level diagram shows the dependencies within the system. Looking at this diagram we can see that the Social Network has a single dependency. We can also see that the Cron Jobs are dependent on almost every component. ![test](https://github.com/tesera/WEHub/blob/master/wiki/images/Highlevel.jpg?raw=true)
+This high level diagram shows the dependencies within the system. Looking at this diagram we can see that the Social Network has a single dependency. We can also see that the Website is dependent on everything. ![test](https://github.com/tesera/WEHub/blob/master/wiki/images/Highlevel.jpg?raw=true)
