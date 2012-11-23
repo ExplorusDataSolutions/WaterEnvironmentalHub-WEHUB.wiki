@@ -1,0 +1,1 @@
+A copy of the current working crontab file can be viewed [here](https://github.com/tesera/WEHub/blob/master/crontab). In the case of this file the Search App, Catalogue Service, and GeoNetwork are all running on a single Amazon instance.
