@@ -1,10 +1,10 @@
-EngineY exists in its own [repository](https://github.com/tesera/EngineY). EngineY runs on Rails 2 and an older version of Ruby.
+EngineY exists in its own [repository](https://github.com/tesera/EngineY). EngineY runs on Rails 2.3.5 and  Ruby 1.8.7.
 
 ## To install EngineY
 
 * Pull the code down
 * Install RVM
-* Setup rvm with Ruby 1.8.7
+* Setup rvm with Ruby 1.8.7 and Rails 2.3.5
 * Run bundler
 * Run EngineY's create.sh then populate.sh 
 * Start Rails via _script/server -p 3002 --debugger_ to test that dependencies are resolved, then visit the running site to ensure it's working
