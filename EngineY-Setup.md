@@ -1,4 +1,4 @@
-EngineY exists in its own [repository](https://github.com/tesera/EngineY). 
+EngineY exists in its own [repository](https://github.com/tesera/EngineY). EngineY runs on Rails 2 and an older version of Ruby.
 
 ## To install EngineY
 
