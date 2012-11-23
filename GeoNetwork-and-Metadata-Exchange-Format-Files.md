@@ -1,6 +1,4 @@
-Geonetwork's Metadata Exchange Format (MEF)
-
-Geonetwork uses MEF files to import data into it's catalog.
+Geonetwork uses Metadata Exchange Format (MEF) files to import data into its Search Index. The WEHub uses a cron job (/geonetwork/do_import.rb) to create and update MEF files daily.
 
 MEF files are actually zip files. 
 
