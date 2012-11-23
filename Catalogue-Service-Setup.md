@@ -15,7 +15,7 @@ You can find the Catalogue Service in [/services/catalogue/](https://github.com/
 * Run rake db:create
 * Run rake db:migrate
 * Run rake db:fixtures:load
-* [dude[test]]Spatially enable the _catalogue_development_ database.
+* [test](Postgres, Spatially Enable a Postgres Database)Spatially enable the _catalogue_development_ database.
 * Run bundler
 * Modify the IP addresses of the dependencies if needed in the /config/environments/ directory
 * Start Rails _rails server -p 3000 --debugger_ to test that our dependencies are resolved, then visit the running site. 
