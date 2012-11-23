@@ -1,4 +1,4 @@
-Geonetwork uses Metadata Exchange Format (MEF) files to import data into its Search Index. The WEHub uses a cron job (/geonetwork/do_import.rb) to create and update MEF files daily.
+Geonetwork uses Metadata Exchange Format (MEF) files to import data into its Search Index. The WEHub uses a cron job (/geonetwork/do_import.rb) to update the Search Index daily, this cron jog creates MEF files and pushes them to GeoNetwork daily.
 
 MEF files are actually zip files. 
 
