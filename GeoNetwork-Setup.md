@@ -1,6 +1,6 @@
 Setup GeoNetwork using the instructions outlined on their [website](http://www.geonetwork-opensource.org/manuals/trunk/users/quickstartguide/installing/index.html).
 
-GeoNetwork has been modified for the WEHub, once GeoNetwork is installed and running copy our [dependencies](https://github.com/tesera/WEHub/tree/master/dependencies/geonetwork) into the respective directory. 
+GeoNetwork has been modified for the WEHub, once GeoNetwork is installed and running, copy our [dependencies](https://github.com/tesera/WEHub/tree/master/dependencies/geonetwork) into the respective directory. 
 
 WEHub modifications of GeoNetwork include:
 
