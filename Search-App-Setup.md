@@ -1,4 +1,4 @@
-You can find the Search App in [/apps/search/](https://github.com/tesera/WEHub/tree/master/apps/search), within this repository. The Search App runs on Ruby 1.9.2-p180 and Rails 3.0.3. the Search App depends on GeoServer, GeoNetwork, EngineY, and the Catalogue Service. This Search App will not work properly until all those dependencies are running. The Search App does not have a database.
+You can find the Search App in [/apps/search/](https://github.com/tesera/WEHub/tree/master/apps/search). The Search App runs on Ruby 1.9.2-p180 and Rails 3.0.3. the Search App depends on GeoServer, GeoNetwork, EngineY, and the Catalogue Service. This Search App will not work properly until all those dependencies are running. The Search App does not have a database.
 
 ## To Install the Search App
 
