@@ -4,5 +4,5 @@ GeoNetwork has been modified for the WEHub, once GeoNetwork is installed and run
 
 WEHub modifications of GeoNetwork include:
 
-1. Extension of the search result to include JSON metadata
+1. Extension of the MEF upload schema and search result schema to pass along additional metadata in the form of JSON
 1. A bug fix which prevented search results from being searchable by date range
