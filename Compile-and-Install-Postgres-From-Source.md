@@ -1,3 +1,3 @@
-Out of the box Postgres limits table names and column names to 63 characters. In order for support user submitted CSV data we needed to increase this limitation. Currently we're using 192.
+Out of the box Postgres limits table names and column names to 63 characters. In order to support user submitted CSV data we needed to increase this limitation. Currently we're using 192.
 
 For the most part, to compile Postgres from source follow these instructions [9 Steps to Install and Configure PostgreSQL from Source on Linux](http://www.thegeekstuff.com/2009/04/linux-postgresql-install-and-configure-from-source/). Once you've downloaded the latest souce, find the pg_config_manual.h file then modify the NAMEDATALEN variable. It should read _#define NAMEDATALEN 192_.
