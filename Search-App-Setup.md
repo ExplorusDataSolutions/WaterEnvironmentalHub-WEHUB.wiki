@@ -15,8 +15,6 @@ You can find the Search App in [/apps/search/](https://github.com/tesera/WEHub/t
 
 _/config/environments/production.rb_ dependency configuration example
 
-> # End points for our various dependencies
-
 > config.geoserver_address = 'http://184.73.111.158:8080'   
 
 > config.enginey_address = 'http://localhost:3002'
