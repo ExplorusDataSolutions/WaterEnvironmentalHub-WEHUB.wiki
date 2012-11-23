@@ -25,7 +25,7 @@ _/config/environments/production.rb_ dependency configuration example
 
 _rvm list_
 
-rvm rubies
+> rvm rubies
 
 > => ruby-1.9.2-p180 [ x86_64 ]
 
