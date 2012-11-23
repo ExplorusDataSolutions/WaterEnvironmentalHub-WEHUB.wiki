@@ -1,0 +1,1 @@
+Initialization scripts for all the applications can be found in the [init.d](https://github.com/tesera/WEHub/tree/master/init.d) directory. Copy the respective script into the server's /etc/init.d directory to make use of the Linux initialization daemon.
