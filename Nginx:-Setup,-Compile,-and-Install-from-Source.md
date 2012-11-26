@@ -24,8 +24,8 @@ Copy the [nginx.conf](https://github.com/tesera/WEHub/blob/master/nginx/nginx.co
 
 Copy [../init.d/nginx](https://github.com/tesera/WEHub/blob/master/init.d/nginx) to the /etc/init.d/ directory
 
-run 'apps/search/boot.sh'
+run _'apps/search/boot.sh'_
 
-run 'services/catalogue/boot.sh'
+run _'services/catalogue/boot.sh'_
 
-run 'service nginx start'
+run _'service nginx start'_
