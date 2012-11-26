@@ -6,11 +6,13 @@ Grab the dependency: _curl -c - -O ftp://ftp.csx.cam.ac.uk/pub/software/programm
 
 Grab the source: _curl -c - -O http://nginx.org/download/nginx-1.0.13.tar.gz_
 
-./configure --prefix=/etc/nginx/ --sbin-path=/usr/sbin/nginx --pid-path=/tmp/nginx.pid --error-log-path=/tmp/nginx.error.log --http-log-path=/tmp/nginx.access.log --user=nginx --group=nginx --conf-path=/etc/nginx/nginx.conf --with-pcre=/tmp/pcre-8.21/
+Run: 
 
-make
+_./configure --prefix=/etc/nginx/ --sbin-path=/usr/sbin/nginx --pid-path=/tmp/nginx.pid --error-log-path=/tmp/nginx.error.log --http-log-path=/tmp/nginx.access.log --user=nginx --group=nginx --conf-path=/etc/nginx/nginx.conf --with-pcre=/tmp/pcre-8.21/_
 
-sudo make install
+_make_
+
+_sudo make install_
 
 For more details visit these links:
 * http://wiki.nginx.org/RedHatNginxInitScript
