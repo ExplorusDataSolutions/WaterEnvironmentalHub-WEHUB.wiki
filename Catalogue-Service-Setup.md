@@ -6,6 +6,7 @@ You can find the Catalogue Service in [/services/catalogue/](https://github.com/
 * Use the Linux distributions package manager (yum, apt-get) to install GDAL
 * [[Postgres, Compile and Install Postgres From Source]] to increase the default column and table name lengths
 * Use the Linux distributions package manager (yum, apt-get) to install PostGIS and it's associated utilities
+* Install [nginx](Nginx: Setup, Compile, and Install from Source)
 
 ### Install the app
 
