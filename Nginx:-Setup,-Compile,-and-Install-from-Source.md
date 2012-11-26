@@ -13,10 +13,8 @@ make
 sudo make install
 
 For more details visit these links:
-
-  http://wiki.nginx.org/RedHatNginxInitScript
-
-  http://wiki.nginx.org/Install#Building_Nginx_From_Source
+* http://wiki.nginx.org/RedHatNginxInitScript
+* http://wiki.nginx.org/Install#Building_Nginx_From_Source
 
 ## Setup
 
