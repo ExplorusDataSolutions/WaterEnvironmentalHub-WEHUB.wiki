@@ -22,7 +22,7 @@ For more details visit these links:
 
 Copy the [nginx.conf](https://github.com/tesera/WEHub/blob/master/nginx/nginx.conf) file to the /etc/nginx/ directory
 
-Copy ../init.d/nginx to the /etc/init.d/ directory
+Copy [../init.d/nginx](https://github.com/tesera/WEHub/blob/master/init.d/nginx) to the /etc/init.d/ directory
 
 run 'apps/search/boot.sh'
 
