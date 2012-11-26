@@ -14,3 +14,4 @@
 
 [[Catalogue Service Setup]]
 
+[[Search App Setup]]
