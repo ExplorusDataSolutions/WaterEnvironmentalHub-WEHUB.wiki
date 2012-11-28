@@ -5,7 +5,7 @@ On our production machine you can start, stop, or restart our applications throu
 To stop unicorn, log onto the production machine then run _kill --QUIT `cat tmp/pids/unicorn.pid`_ while in the Rails app root (e.g. /projects/WEHub/services/catalogue or /projects/WEHub/apps/search). To start unicorn run the boot.sh script in the respective directory.
 
 ### Connecting to Postgres
-Log onto the production machine and run _psql -U username -c catalogue_development_
+Log onto the production machine and run _psql -U catalogue -c catalogue_development_
 
 ### Updating Git
 Run a _git pull_ request.
