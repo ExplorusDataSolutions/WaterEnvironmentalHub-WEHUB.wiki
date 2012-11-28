@@ -10,9 +10,5 @@ Log onto the production machine and run _psql -U username -c catalogue_developme
 ### Updating Git
 Run a _git pull_ request.
 
-
-
-
-
-
-
+### Caching
+The catalogue service and search app make use of html file caching, actionview caching, and memcached. The HTML cache is located in /projects/WEHub/apps/search/public and you can discover the location of all these caches in the config files.
