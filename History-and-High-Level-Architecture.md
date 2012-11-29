@@ -1,5 +1,8 @@
 The WEHub was developed under stringent constraints both in time and resources. In order to make use of available resources and meet delivery schedules a number of open source applications and projects were used.
 
+## High Level Architectural Diagram
+This high level diagram shows the dependencies within the system. Looking at this diagram we can see that the Social Network has a single dependency. We can also see that the Website is dependent on almost everything. It's important to note that the dependency between the Website and GeoServer is minimal, we're using GeoServer and its out of the box caching to display shape files via Open Layers. The Catalogue Service and GeoServer have a stronger dependency where the Catalogue Service is depending on data and format translations from GeoServer.  ![test](https://github.com/tesera/WEHub/blob/master/wiki/images/Highlevel.jpg?raw=true) 
+
 ## Open source applications
 ### GeoNetwork
 GeoNetwork acts as our search index, it provides free text search, date range search, and bounding box search capabilities. GeoNetwork is a fairly heavy weight and clunky application, but it's functionality meet our needs. The Open Source [Elasticsearch](http://www.elasticsearch.com/) application was also evaluated, however its lack of geographic search capabilities and the effort required to implement these features kept us from using it.
@@ -36,6 +39,3 @@ A number of console scripts have been created to manage the WEHub. Some of these
 * search/do_prime_search_and_email.sh - This script primes the Search App cache after the cache has been purged.
 * consoles/catalogue/do_refresh_geoserver_cache.sh - This script caches some of the large datasets from GeoServer in the Catalogue Service to make downloads quicker.
 * consoles/geonetwork/do_reboot_tomcat_when_offline_and_email.sh - This script monitors GeoNetwork's Tomcat and restarts it when crashes.
-
-## High Level Architectural Diagram
-This high level diagram shows the dependencies within the system. Looking at this diagram we can see that the Social Network has a single dependency. We can also see that the Website is dependent on almost everything. It's important to note that the dependency between the Website and GeoServer is minimal, we're using GeoServer and its out of the box caching to display shape files via Open Layers. The Catalogue Service and GeoServer have a stronger dependency where the Catalogue Service is depending on data and format translations from GeoServer.  ![test](https://github.com/tesera/WEHub/blob/master/wiki/images/Highlevel.jpg?raw=true)
