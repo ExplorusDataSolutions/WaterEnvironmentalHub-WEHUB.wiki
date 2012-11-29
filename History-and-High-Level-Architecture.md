@@ -5,7 +5,7 @@ This high level diagram shows the dependencies within the system. Looking at thi
 
 ## Open source applications
 ### GeoNetwork
-GeoNetwork acts as our search index, it provides free text search, date range search, and bounding box search capabilities. GeoNetwork is a fairly heavy weight and clunky application, but it's functionality meet our needs. The Open Source [Elasticsearch](http://www.elasticsearch.com/) application was also evaluated, however its lack of geographic search capabilities and the effort required to implement these features kept us from using it.
+GeoNetwork acts as our search index, it provides free text search, date range search, and bounding box search capabilities. GeoNetwork is a fairly heavy weight and clunky application, but it meets our needs. The Open Source [Elasticsearch](http://www.elasticsearch.com/) application was also evaluated, however its lack of geographic search capabilities and the effort required to implement these features kept us from using it.
 
 ### GeoServer
 GeoServer holds our base data layer - base data is maintained internally by the Tesera team. GeoServer offered a user friendly interface to maintain and add new datasets. Going forward the base data could be moved into the Catalogue service alongside our User submitted data. However on our first iterations the WEHub did not allow users to edit datasets upon submission and GeoServer allowed the Tesera team to manage data out of the box.
