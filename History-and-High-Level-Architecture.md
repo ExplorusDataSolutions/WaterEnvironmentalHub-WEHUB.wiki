@@ -27,7 +27,7 @@ The Catalogue Service contains most of the application data - GeoServer contains
 ### Consoles and Cronjobs
 A number of console scripts have been created to manage the WEHub. Some of these scripts have been single use scripts while others are run on a schedule via cronjobs. 
 ### Scheduled Scripts
-* catalogue/kill_pgsql2shp.sh - pgsql2shp is a PostGIS utility triggered from the catalogue service when translating a shape file. This script kills any hung up instances of pgsql20shp daily.
+* catalogue/kill_pgsql2shp.sh - pgsql2shp is a PostGIS utility triggered from the catalogue service when translating a shape file. This script kills any hung up instances of pgsql2shp daily.
 * catalogue/do_import_geocens.sh - GeoCens is an organization that provides some of our external services. This script pings GeoCens then updates the Catalogue Service daily.
 * catalogue/do_import_alberta_water_portal.sh - The Alberta Water Portal is an organization that provides some of our external services. This script pings The Alberta Water Portal then updates the Catalogue Service daily.
 * catalogue/do_import_water_cloud.sh - The Water Cloud is an organization that provides some of our external services. This script pings the Water Cloud then updates the Catalogue Service daily.
