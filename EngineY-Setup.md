@@ -1,7 +1,7 @@
 EngineY exists in its own [repository](https://github.com/tesera/EngineY). EngineY runs on Rails 2.3.5 and  Ruby 1.8.7.
 
-#### last updates
-## yr on Jan 31 2013
+## last updates
+#### yr on Jan 31 2013
 Second Rails security vulnerability in the last month. Upgraded publicly facing apps like search. Had some issues which I don't really recall and decided to make gemsets for each apps; search, catalogue and engineY. Also done these:
 1. Reinstalled RVM and created gemset for each app.
 2. Changed EngineY so can use bundler like other rails 3 apps: http://gembundler.com/rails23.html
