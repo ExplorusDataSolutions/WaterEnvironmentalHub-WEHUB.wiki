@@ -13,15 +13,16 @@ EngineY exists in its own [repository](https://github.com/tesera/EngineY). Engin
 
 #### Setting up Ruby 1.8.7 ans Rails 2.3.5
 1. cd into apps directory
-2. clone repo: `` git clone https://github.com/tesera/WEHub.git ``
-3. install RVM : https://rvm.io/rvm/install/  `` \curl -L https://get.rvm.io | bash -s stable ``
-4. install ruby 1.8.7 : `` rvm install 1.8.7 ``
-5. switch to new ruby : `` rvm use 1.8.7 ``
-6. create new gemset : `` rvm gemset create weenginey-rails235 ``
-7. switch to new gemset: `` rvm 1.8.7@weenginey-rails235 ``
-8. install rails 2.3.5 : `` gem install rails -v 2.3.5 ``
-9. run bundler : `` bundle install ``
-10. there should be a .rvmrc file in the app root it has to match the gemset created.
+2. cd WEHub
+3. clone repo: `` git clone https://github.com/tesera/WEHub.git ``
+4. install RVM : https://rvm.io/rvm/install/  `` \curl -L https://get.rvm.io | bash -s stable ``
+5. install ruby 1.8.7 : `` rvm install 1.8.7 ``
+6. switch to new ruby : `` rvm use 1.8.7 ``
+7. create new gemset : `` rvm gemset create weenginey-rails235 ``
+8. switch to new gemset: `` rvm 1.8.7@weenginey-rails235 ``
+9. install rails 2.3.5 : `` gem install rails -v 2.3.5 ``
+10. run bundler : `` bundle install ``
+11. there should be a .rvmrc file in the app root it has to match the gemset created.
 
 #### Creating RVM wrapper for thin web server (for RedHat other OS might be different)
 from : http://stackoverflow.com/questions/3230404/rvm-and-thin-root-vs-local-user with some changes
