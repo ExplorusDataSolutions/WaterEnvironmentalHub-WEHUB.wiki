@@ -11,6 +11,31 @@ EngineY exists in its own [repository](https://github.com/tesera/EngineY). Engin
 * Stop the server
 * Start the server using boot.sh to start the production environment
 
+#### Setting up Ruby 1.8.7 ans Rails 2.3.5
+1. cd into apps directory
+2. clone repo: `` git clone https://github.com/tesera/WEHub.git ``
+3. install RVM : https://rvm.io/rvm/install/  `` \curl -L https://get.rvm.io | bash -s stable ``
+4. install ruby 1.8.7 : `` rvm install 1.8.7 ``
+5. switch to new ruby : `` rvm use 1.8.7 ``
+6. create new gemset : `` rvm gemset create weenginey-rails235 ``
+7. switch to new gemset: `` rvm 1.8.7@weenginey-rails235 ``
+8. install rails 2.3.5 : `` gem install rails -v 2.3.5 ``
+9. run bundler : `` bundle install ``
+10. there should be a .rvmrc file in the app root it has to match the gemset created.
+
+#### Creating RVM wrapper for thin web server (for RedHat other OS might be different)
+from : http://stackoverflow.com/questions/3230404/rvm-and-thin-root-vs-local-user with some changes
+1. create init.d entry for thin: `` rvmsudo thin install ``
+2. I had to move rc.d file on RedHat : sudo mv /etc/rc.d/thin /etc/rc.d/init.d/thin from http://stackoverflow.com/questions/8198736/cant-configure-thin-to-start-at-system-boot-on-centos
+3. register init.d script : `` sudo /sbin/chkconfig --level 345 thin on ``
+4. generate boot config: `` sudo thin config -C /etc/thin/enginey.yml -c /var/rails/<apps dir> --servers 4 -e production ``
+5. generate rvm wrapper : `` rvm wrapper 1.8.7@weenginey-rails235 bootup thin
+6. edit thin init.d : `` sudo vi /etc/init.d/thin ``
+7. change DEAMON var to: DAEMON=/usr/local/rvm/gems/ruby-<rubyversion>-<rubyrevision>@<gemset>/bin/thin
+8. start service like: sudo service thin start
+
+
+
 ## Additional Environment Info
 
 _rvm list_
