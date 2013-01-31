@@ -2,15 +2,6 @@ EngineY exists in its own [repository](https://github.com/tesera/EngineY). Engin
 
 ## To install EngineY
 
-* Pull the code down
-* Install RVM
-* Setup rvm with Ruby 1.8.7 and Rails 2.3.5
-* Run bundler
-* Run EngineY's create.sh then populate.sh 
-* Start Rails via _script/server -p 3002 --debugger_ to test that dependencies are resolved, then visit the running site to ensure it's working
-* Stop the server
-* Start the server using boot.sh to start the production environment
-
 #### Setting up Ruby 1.8.7 ans Rails 2.3.5
 1. cd into apps directory
 2. cd WEHub
@@ -35,6 +26,16 @@ from : http://stackoverflow.com/questions/3230404/rvm-and-thin-root-vs-local-use
 6. edit thin init.d : `` sudo vi /etc/init.d/thin ``
 7. change DEAMON var to: `` DAEMON=/usr/local/rvm/gems/ruby-<rubyversion>-<rubyrevision>@<gemset>/bin/thin ``
 8. start service like: sudo service thin start
+
+#### old documentation (depricated)
+* Pull the code down
+* Install RVM
+* Setup rvm with Ruby 1.8.7 and Rails 2.3.5
+* Run bundler
+* Run EngineY's create.sh then populate.sh 
+* Start Rails via _script/server -p 3002 --debugger_ to test that dependencies are resolved, then visit the running site to ensure it's working
+* Stop the server
+* Start the server using boot.sh to start the production environment
 
 
 
