@@ -25,13 +25,14 @@ EngineY exists in its own [repository](https://github.com/tesera/EngineY). Engin
 
 #### Creating RVM wrapper for thin web server (for RedHat other OS might be different)
 from : http://stackoverflow.com/questions/3230404/rvm-and-thin-root-vs-local-user with some changes
+
 1. create init.d entry for thin: `` rvmsudo thin install ``
 2. I had to move rc.d file on RedHat : sudo mv /etc/rc.d/thin /etc/rc.d/init.d/thin from http://stackoverflow.com/questions/8198736/cant-configure-thin-to-start-at-system-boot-on-centos
 3. register init.d script : `` sudo /sbin/chkconfig --level 345 thin on ``
 4. generate boot config: `` sudo thin config -C /etc/thin/enginey.yml -c /var/rails/<apps dir> --servers 4 -e production ``
 5. generate rvm wrapper : `` rvm wrapper 1.8.7@weenginey-rails235 bootup thin
 6. edit thin init.d : `` sudo vi /etc/init.d/thin ``
-7. change DEAMON var to: DAEMON=/usr/local/rvm/gems/ruby-<rubyversion>-<rubyrevision>@<gemset>/bin/thin
+7. change DEAMON var to: `` DAEMON=/usr/local/rvm/gems/ruby-<rubyversion>-<rubyrevision>@<gemset>/bin/thin ``
 8. start service like: sudo service thin start
 
 
