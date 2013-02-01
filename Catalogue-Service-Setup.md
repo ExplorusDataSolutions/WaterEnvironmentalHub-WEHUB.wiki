@@ -1,4 +1,4 @@
-You can find the Catalogue Service in [/services/catalogue/](https://github.com/tesera/WEHub/tree/master/services/catalogue). The Catalogue Service runs on Ruby 1.9.2-p180 and Rails 3.0.3. This app depends on the GeoServer and the GeoNetwork application in addition to PostGIS and GDAL. The Catalogue Service will not work properly until all those dependencies are running.
+You can find the Catalogue Service in [/services/catalogue/](https://github.com/tesera/WEHub/tree/master/services/catalogue). The Catalogue Service runs on Ruby 1.9.3 and Rails 3.0.3. This app depends on the GeoServer and the GeoNetwork application in addition to PostGIS and GDAL. The Catalogue Service will not work properly until all those dependencies are running.
 
 ## To Install the Catalogue Service
 
@@ -14,8 +14,8 @@ You can find the Catalogue Service in [/services/catalogue/](https://github.com/
 
 1. from apps dir clone repo from github : `` git clone https://github.com/tesera/WEHub.git ``
 2. install rvm if not installed : https://rvm.io/rvm/install/ ``  \curl -L https://get.rvm.io | bash -s stable ``
-3. install ruby 1.9.2 via rvm : `` rvm install 1.9.2 ``
-4. switch to ruby 1.9.2 ruby : `` rvm use 1.9.2 ``
+3. install ruby 1.9.3 via rvm : `` rvm install 1.9.3 ``
+4. switch to ruby 1.9.3 ruby : `` rvm use 1.9.3 ``
 5. create gemset for app : `` rvm gemset create wecat-rails303 `` (has to be named same as .rvmrc file)
 6. cd into catalog app root dir : `` cd WEHub/services/catalogue `` (should ask you to trust the .rvmrc -> yes)
 7. install rails : `` gem install rails -v 3.0.3 ``
