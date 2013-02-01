@@ -1,11 +1,21 @@
-You can find the Search App in [/apps/search/](https://github.com/tesera/WEHub/tree/master/apps/search). The Search App runs on Ruby 1.9.2-p180 and Rails 3.0.3. the Search App depends on GeoServer, GeoNetwork, EngineY, and the Catalogue Service. This Search App will not work properly until all those dependencies are running. The Search App does not have a database.
+You can find the Search App in [/apps/search/](https://github.com/tesera/WEHub/tree/master/apps/search). The Search App runs on Ruby 1.9.3 and Rails 3.0.20. the Search App depends on GeoServer, GeoNetwork, EngineY, and the Catalogue Service. This Search App will not work properly until all those dependencies are running. The Search App does not have a database.
 
 ## To Install the Search App
 
-* Pull the code down
-* Install RVM
-* Setup RVM with Ruby 1.9.2-p180 and Rails 3.0.3
-* Run bundler
+##### app setup
+
+1. from apps dir clone repo from github : `` git clone https://github.com/tesera/WEHub.git ``
+2. install rvm if not installed : https://rvm.io/rvm/install/ ``  \curl -L https://get.rvm.io | bash -s stable ``
+3. install ruby 1.9.3 via rvm if not installed: `` rvm install 1.9.3 ``
+4. switch to ruby 1.9.3 ruby: `` rvm use 1.9.3 ``
+5. create gemset for app : `` rvm gemset create wesearch-rails3020 `` (has to be named same as .rvmrc file)
+6. cd into catalog app root dir : `` cd WEHub/services/catalogue `` (should ask you to trust the .rvmrc -> yes)
+7. install rails : `` gem install rails -v 3.0.20 ``
+8. run bundler : `` bundler install ``
+
+** .rvmrc note: rvm will switch to the proper gemset because the init.d.script cd's into the app directory and triggers the .rvmrc. If at one point the app startup changes this might have to be revisited.
+
+##### app startup
 * Modify the IP addresses of the dependencies if needed in the /config/environments/ directory
 * Start Rails _rails server -p 3001 --debugger_ to test that our dependencies are resolved, then visit the running site. 
 * Stop the server
