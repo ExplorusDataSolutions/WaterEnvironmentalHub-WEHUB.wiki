@@ -21,14 +21,15 @@ You can find the Catalogue Service in [/services/catalogue/](https://github.com/
 7. install rails : `` gem install rails -v 3.0.3 ``
 8. run bundler : `` bundler install ``
 
-** .rvmrc note: rvm will switch to the gemset because the init.d.script cd's into the app directory. If at one point the app startup changes this might have to be revisited.
+** .rvmrc note: rvm will switch to the proper gemset because the init.d.script cd's into the app directory and triggers the .rvmrc. If at one point the app startup changes this might have to be revisited.
 
 ##### db setup
 * Run rake db:create
 * Run rake db:migrate
 * Run rake db:fixtures:load
 * [Spatially enable the _catalogue_development_ database](Postgres, Spatially Enable a Postgres Database)
-* Run bundler
+
+##### other settings and app startup
 * Modify the IP addresses of the dependencies if needed in the /config/environments/ directory
 * Start Rails _rails server -p 3000 --debugger_ to test that our dependencies are resolved, then visit the running site. 
 * Stop the server
