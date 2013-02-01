@@ -12,14 +12,16 @@ You can find the Catalogue Service in [/services/catalogue/](https://github.com/
 
 ##### app setup
 
-1. clone repo from github : `` git clone https://github.com/tesera/WEHub.git ``
+1. from apps dir clone repo from github : `` git clone https://github.com/tesera/WEHub.git ``
 2. install rvm if not installed : https://rvm.io/rvm/install/ ``  \curl -L https://get.rvm.io | bash -s stable ``
 3. install ruby 1.9.2 via rvm : `` rvm install 1.9.2 ``
 4. switch to ruby 1.9.2 ruby : `` rvm use 1.9.2 ``
-5. create gemset for app : `` rvm gemset create wecat-rails303 ``
-6. switch to new gemset : rvm 1.9.3@wecat-rails303
+5. create gemset for app : `` rvm gemset create wecat-rails303 `` (has to be named same as .rvmrc file)
+6. cd into catalog app root dir : `` cd WEHub/services/catalogue `` (should ask you to trust the .rvmrc -> yes)
 7. install rails : `` gem install rails -v 3.0.3 ``
 8. run bundler : `` bundler install ``
+
+** .rvmrc note: rvm will switch to the gemset because the init.d.script cd's into the app directory. If at one point the app startup changes this might have to be revisited.
 
 ##### db setup
 * Run rake db:create
